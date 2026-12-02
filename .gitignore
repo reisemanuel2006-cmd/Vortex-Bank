@@ -1,0 +1,20 @@
+# Compiled class files
+bin/
+*.class
+
+# Dependencies (manage via VS Code Java or download manually)
+# lib/   # descomente se quiser ignorar as libs
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
