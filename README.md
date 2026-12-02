@@ -1,32 +1,39 @@
 # Vortex Bank
 
-Sistema bancário simples desenvolvido em Java (projeto VS Code Java).
+Sistema bancário simples desenvolvido em Java (projeto VS Code / Spring Boot).
 
 ## Funcionalidades
 - Cadastro de clientes
-- Login / autenticação
-- Dashboard
+- Login / autenticação (por CPF)
+- Dashboard com saldo
 - Extrato de contas
-- Transferências
+- Transferências entre contas
 - Área administrativa
 
 ## Estrutura do Projeto
-- `src/` — código fonte (controllers, models, services, repositories, JSPs, CSS e imagens)
-- `lib/` — dependências (JARs)
-- `dados.db` — banco de dados SQLite
+- `src/` — código fonte completo (controllers, models, services, repositories, JSPs, CSS)
 - `.vscode/` — configurações do VS Code
+- `dados.db` e pasta `lib/` — arquivos binários (veja instruções abaixo)
 
 ## Como executar
-1. Abra a pasta no **VS Code**
-2. Instale a extensão **Extension Pack for Java**
-3. As dependências estão na pasta `lib/`
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/reisemanuel2006-cmd/Vortex-Bank.git
+   cd Vortex-Bank
+   ```
+2. Baixe o arquivo original `projeto_Vortex-Bank.zip` e copie a pasta `lib/` e o arquivo `dados.db` para a raiz do projeto (ou extraia-os do zip original).
+3. Abra no **VS Code** com a extensão **Extension Pack for Java**
 4. Execute a classe `com.projeto.Principal`
 
 ## Tecnologias
-- Java
+- Java + Spring Boot
 - JSP
-- SQLite (`dados.db`)
-- Hibernate / JPA (dependências em `lib/`)
+- SQLite
+- Hibernate / JPA
+- Lombok
 
 ## Autor
 Emanuel Reis Silva
+
+---
+**Código-fonte completo publicado em 02/12/2026**
